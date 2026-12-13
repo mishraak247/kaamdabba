@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kaamdabba — daily-use tools, no uploads</title>
+<meta name="description" content="Free open-source daily-use tools for developers, creators, small businesses and university students. Offline-first, no uploads, no accounts, no analytics.">
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="./" aria-label="kaamdabba home"><span class="brand-mark" aria-hidden="true">▦</span> kaamdabba</a>
+  <label class="lang-picker">
+    <span data-i18n="language">Language</span>
+    <select id="lang" aria-label="Language">
+      <option value="en">English</option>
+      <option value="hi">हिन्दी</option>
+      <option value="mr">मराठी</option>
+    </select>
+  </label>
+</header>
+<main>
+  <section class="hero">
+    <h1 data-i18n="heroTitle">Daily-use tools. Nothing leaves your device.</h1>
+    <p data-i18n="heroSub">Free open-source tools for developers, creators, small businesses and university students. Every tool runs 100% in your browser, works offline after first load, and uploads nothing. Test it in airplane mode.</p>
+  </section>
+  <section aria-labelledby="tools-heading">
+    <h2 id="tools-heading" data-i18n="toolsHeading">Tools</h2>
+    <div class="controls">
+      <label class="search">
+        <span data-i18n="searchLabel">Search tools</span>
+        <input id="search" type="search" autocomplete="off" data-i18n-placeholder="searchPlaceholder" placeholder="Try: unit, GST, caption, stats…">
+      </label>
+      <div class="filters" role="group" aria-label="Audience filter" id="filters"></div>
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+    <ul id="tool-grid" class="tool-grid"></ul>
+    <p id="empty" hidden data-i18n="noResults">No tools match. Try a different search or audience.</p>
+  </section>
+  <section class="promise" aria-labelledby="promise-heading">
+    <h2 id="promise-heading" data-i18n="promiseHeading">The no-upload promise</h2>
+    <ul>
+      <li data-i18n="promise1">No accounts, no analytics, no tracking.</li>
+      <li data-i18n="promise2">Your files and numbers never leave this device.</li>
+      <li data-i18n="promise3">MIT licensed — use it, embed it, improve it.</li>
+      <li data-i18n="promise4">Math tools ship with tests. Correctness is shown, not claimed.</li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <p><span data-i18n="footerBuilt">Built in the open by</span> <a href="https://github.com/mishraak247">Harsh Mishra</a> · <a href="https://github.com/mishraak247/kaamdabba">GitHub</a> · MIT</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

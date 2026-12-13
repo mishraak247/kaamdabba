@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>unit-safe — kaamdabba</title>
+<meta name="description" content="Dimensional-analysis calculator: every number carries its unit; incompatible operations are refused. Offline, no uploads.">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="../../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="../../../"><span class="brand-mark" aria-hidden="true">▦</span> kaamdabba</a>
+  <label class="lang-picker"><span id="lang-label">Language</span>
+    <select id="lang" aria-label="Language">
+      <option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option>
+    </select>
+  </label>
+</header>
+<main>
+  <h1>unit-safe</h1>
+  <p id="intro">A calculator that refuses unit mistakes. Every number carries its unit and dimension, so <code>5 m + 3 s</code> is rejected with an explanation instead of silently producing nonsense — the class of error that destroyed NASA's Mars Climate Orbiter in 1999, when pound-force seconds were read as newton-seconds.</p>
+  <form class="expr-form" id="form">
+    <label class="search" style="flex:1 1 320px"><span id="expr-label">Expression</span>
+      <input id="expr" type="text" autocomplete="off" spellcheck="false"
+             placeholder="72 km/h to m/s" value="72 km/h to m/s" aria-describedby="hint">
+    </label>
+    <button type="submit" id="go">Calculate</button>
+  </form>
+  <p id="hint">Use <code>to</code> to convert, <code>+ - * / ^</code> to calculate, <code>&gt; &lt; ==</code> to compare. Examples:</p>
+  <div class="examples" id="examples"></div>
+  <div class="result" id="result" role="status" aria-live="polite"></div>
+  <h2 id="units-heading">Supported units</h2>
+  <p id="units-note">SI and common imperial/Indian units, with exact NIST conversion factors where definitions exist. Temperature scales (°C/°F/K) convert correctly, including negatives like <code>-40 degC to degF</code>.</p>
+  <label class="search"><span id="unit-search-label">Filter units</span>
+    <input id="unit-search" type="search" autocomplete="off" placeholder="metre, lbf, GB…">
+  </label>
+  <table aria-label="Supported units">
+    <thead><tr><th scope="col">Symbol</th><th scope="col">Name</th><th scope="col">Dimension</th></tr></thead>
+    <tbody id="unit-rows"></tbody>
+  </table>
+  <p><a href="../../../">← kaamdabba</a></p>
+</main>
+<footer><p>kaamdabba · MIT · runs fully on your device</p></footer>
+<script type="module" src="unit-safe.js"></script>
+</body>
+</html>

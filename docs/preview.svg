@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="kaamdabba interface preview">
+<rect width="960" height="540" fill="#faf7f0"/>
+<rect width="960" height="64" fill="#ffffff"/>
+<rect y="64" width="960" height="1" fill="#d8d2c4"/>
+<g font-family="system-ui,sans-serif">
+<text x="36" y="42" font-size="26" font-weight="800" fill="#0f766e">▦</text>
+<text x="72" y="42" font-size="26" font-weight="800" fill="#1a1a2e">kaamdabba</text>
+<text x="36" y="128" font-size="34" font-weight="800" fill="#1a1a2e">Daily-use tools. Nothing leaves your device.</text>
+<text x="36" y="162" font-size="17" fill="#4b4b5e">Offline-first · no uploads · no accounts · MIT · English / हिन्दी / मराठी</text>
+<rect x="36" y="196" width="560" height="150" rx="14" fill="#ffffff" stroke="#d8d2c4"/>
+<text x="60" y="236" font-size="24" font-weight="800" fill="#1a1a2e">unit-safe</text>
+<text x="60" y="266" font-size="16" fill="#4b4b5e">Dimensional-analysis calculator: 5 m + 3 s is refused,</text>
+<text x="60" y="290" font-size="16" fill="#4b4b5e">72 km/h to m/s = 20 m/s. Tested math core.</text>
+<rect x="60" y="306" width="120" height="26" rx="13" fill="#e6f2f0"/>
+<text x="76" y="324" font-size="13" font-weight="700" fill="#0b4f4a">Math · offline ✓</text>
+<rect x="620" y="196" width="304" height="150" rx="14" fill="#1a1a2e"/>
+<text x="644" y="240" font-size="19" font-family="ui-monospace,monospace" fill="#faf7f0">72 km/h to m/s</text>
+<text x="644" y="278" font-size="24" font-weight="800" fill="#2dd4bf">→ 20 m/s</text>
+<text x="644" y="318" font-size="15" font-family="ui-monospace,monospace" fill="#fdba74">5 m + 3 s → refused ✓</text>
+<text x="36" y="410" font-size="17" fill="#4b4b5e">One new unique tool every week: stats-honest · gst-invoice-check · caption-qa · portal-ready</text>
+<text x="36" y="452" font-size="15" fill="#4b4b5e">Interface preview illustration — live demo: mishraak247.github.io/kaamdabba</text>
+</g>
+</svg>
