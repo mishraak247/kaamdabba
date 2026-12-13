@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>stats-honest — kaamdabba</title>
+<meta name="description" content="P-value, confidence-interval and A/B-test interpreter that says what your result does NOT mean. Offline, no uploads.">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="../../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="../../../"><span class="brand-mark" aria-hidden="true">▦</span> kaamdabba</a>
+  <label class="lang-picker"><span id="lang-label">Language</span>
+    <select id="lang" aria-label="Language">
+      <option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option>
+    </select>
+  </label>
+</header>
+<main>
+  <h1>stats-honest</h1>
+  <p id="intro">Calculators give you a p-value and stop — then the wrong conclusion walks in. A systematic review of 55 studies (15,000+ participants) found p-values and confidence intervals are persistently misread, even by researchers. This tool puts the effect size and interval first, and explicitly crosses out what your result does <em>not</em> mean, following the American Statistical Association's 2016 statement.</p>
+
+  <h2 id="ab-heading">A/B test: two proportions</h2>
+  <form id="ab-form" class="field-grid">
+    <label><span data-s="aTotal">Group A total</span><input id="a-total" type="number" min="1" step="1" value="1000" required></label>
+    <label><span data-s="aSuccess">Group A successes</span><input id="a-success" type="number" min="0" step="1" value="100" required></label>
+    <label><span data-s="bTotal">Group B total</span><input id="b-total" type="number" min="1" step="1" value="1000" required></label>
+    <label><span data-s="bSuccess">Group B successes</span><input id="b-success" type="number" min="0" step="1" value="130" required></label>
+    <button type="submit" data-s="analyse">Analyse</button>
+  </form>
+  <div class="result" id="ab-result" role="status" aria-live="polite"></div>
+
+  <h2 id="plan-heading">Plan first: sample size per group</h2>
+  <form id="plan-form" class="field-grid">
+    <label><span data-s="baseline">Baseline rate %</span><input id="baseline" type="number" min="0.01" max="99.99" step="any" value="10" required></label>
+    <label><span data-s="target">Smallest change worth detecting %</span><input id="target" type="number" min="0.01" max="99.99" step="any" value="13" required></label>
+    <label><span data-s="power">Power %</span><input id="power" type="number" min="1" max="99" step="any" value="80" required></label>
+    <button type="submit" data-s="plan">Calculate n</button>
+  </form>
+  <div class="result" id="plan-result" role="status" aria-live="polite"></div>
+
+  <h2 id="mean-heading">Confidence interval for a mean (t)</h2>
+  <form id="mean-form" class="field-grid">
+    <label><span data-s="mean">Sample mean</span><input id="mean" type="number" step="any" value="50" required></label>
+    <label><span data-s="sd">Sample SD</span><input id="sd" type="number" min="0" step="any" value="10" required></label>
+    <label><span data-s="n">Sample size n</span><input id="n" type="number" min="2" step="1" value="25" required></label>
+    <button type="submit" data-s="analyse2">Analyse</button>
+  </form>
+  <div class="result" id="mean-result" role="status" aria-live="polite"></div>
+
+  <h2 id="sim-heading">See it: “significance” when nothing is happening</h2>
+  <p id="sim-note">Simulates A/B tests where both groups have the identical 10% rate. About 5% still come out “significant” at p &lt; 0.05 — that is what the threshold means.</p>
+  <button type="button" id="sim-run" data-s="simulate">Run 2,000 simulated tests</button>
+  <div class="result" id="sim-result" role="status" aria-live="polite"></div>
+
+  <p id="limits">Limits: two-proportion z-test and normal-approximation sample size (flagged when expected counts &lt; 5); t interval assumes roughly normal data / adequate n. No black-box tests, no advice claims. Formulas and tests are in the repo.</p>
+  <p><a href="../../../">← kaamdabba</a></p>
+</main>
+<footer><p>kaamdabba · MIT · runs fully on your device</p></footer>
+<script type="module" src="stats-honest.js"></script>
+</body>
+</html>

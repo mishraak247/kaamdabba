@@ -45,3 +45,11 @@ th,td{border:1px solid var(--border);padding:.45rem .6rem;text-align:left}
   :root{--bg:#12121c;--surface:#1d1d2b;--ink:#f2efe6;--muted:#c9c4b4;--border:#3a3a4d;--accent:#2dd4bf;--accent-ink:#06231f;--focus:#fbbf24}
   .tag{background:#123b36;color:#99f6e4} code{background:#2a2a3d} .result.error{color:#fdba74}
 }
+
+.field-grid{display:flex;flex-wrap:wrap;gap:.8rem;align-items:end;margin:1rem 0}
+.field-grid label{display:flex;flex-direction:column;gap:.35rem;font-weight:600}
+.field-grid input{padding:.55rem .7rem;border:1.5px solid var(--muted);border-radius:10px;background:var(--surface);color:var(--ink);width:11rem}
+.field-grid button,main>button{background:var(--accent);color:var(--accent-ink);border:0;border-radius:10px;padding:.7rem 1.2rem;font-weight:800;cursor:pointer}
+.result p{margin:.45rem 0;font-size:1.02rem}
+.not-mean{margin:.3rem 0;padding-left:1.2rem}
+.not-mean li{color:var(--muted);font-size:.98rem;margin:.25rem 0}

@@ -1,6 +1,6 @@
 // kaamdabba service worker: precache shell + tools for offline use.
 // Bump CACHE when shipping a new tool or changing cached files.
-const CACHE = 'kaamdabba-v1';
+const CACHE = 'kaamdabba-v2';
 const ASSETS = [
   './', 'index.html', 'styles.css', 'app.js', 'icon.svg', 'manifest.webmanifest',
   'i18n/en.json', 'i18n/hi.json', 'i18n/mr.json',
@@ -8,7 +8,11 @@ const ASSETS = [
   'packages/tools/unit-safe/meta.json',
   'packages/tools/unit-safe/index.html',
   'packages/tools/unit-safe/unit-safe.js',
+  'packages/tools/stats-honest/meta.json',
+  'packages/tools/stats-honest/index.html',
+  'packages/tools/stats-honest/stats-honest.js',
   'packages/math-core/units.js',
+  'packages/math-core/stats.js',
 ];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));

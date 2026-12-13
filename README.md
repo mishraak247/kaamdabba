@@ -22,9 +22,10 @@ airplane mode, and keep working.
 | Tool | For | What it does |
 |---|---|---|
 | [unit-safe](packages/tools/unit-safe/) | Developers, university, business, math | Dimensional-analysis calculator: every number carries its unit; `5 m + 3 s` is refused with an explanation. Exact NIST factors, temperature scales, comparisons. |
+| [stats-honest](packages/tools/stats-honest/) | University, creators, business, developers, math | P-value / CI / A/B-test interpreter that says what your result does **not** mean. Effect size first, sample-size planner, no-effect simulation. |
 
-New unique tool every week — see the roadmap issues. Next up: `stats-honest`
-(p-values/CIs without the misreading), `gst-invoice-check`, `caption-qa`, `portal-ready`.
+New unique tool every week — see the roadmap issues. Next up:
+`gst-invoice-check`, `caption-qa`, `portal-ready`.
 
 ## Run it
 
@@ -46,9 +47,10 @@ npm test             # node --test, zero dependencies
 ```
 
 Math correctness is shown, not claimed: known-value tests against exact NIST
-definitions, property tests (conversion round-trips for every unit, dimension-algebra
-associativity), and a Mars Climate Orbiter regression case (`1 lbf*s` must never
-silently equal `1 N*s`).
+definitions and textbook statistics tables, property tests (conversion
+round-trips, dimension algebra, CI width vs n), a seeded simulation-convergence
+test, and a Mars Climate Orbiter regression case (`1 lbf*s` must never
+silently equal `1 N*s`). CI runs the suite on Node 20 + 22 for every push/PR.
 
 ## How it's built
 
