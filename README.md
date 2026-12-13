@@ -50,7 +50,7 @@ Math correctness is shown, not claimed: known-value tests against exact NIST
 definitions and textbook statistics tables, property tests (conversion
 round-trips, dimension algebra, CI width vs n), a seeded simulation-convergence
 test, and a Mars Climate Orbiter regression case (`1 lbf*s` must never
-silently equal `1 N*s`). CI runs the suite on Node 20 + 22 for every push/PR.
+silently equal `1 N*s`).
 
 ## How it's built
 
